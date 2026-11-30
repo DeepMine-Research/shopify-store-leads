@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "properties": {
+    "mode": {
+      "type": "string",
+      "enum": [
+        "discovery",
+        "enrichment"
+      ]
+    },
+    "storeDomains": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 500
+    },
+    "maxStores": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "onlyShopify": {
+      "type": "boolean"
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "additionalProperties": false
+}

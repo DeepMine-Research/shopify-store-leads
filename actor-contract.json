@@ -1,0 +1,58 @@
+{
+  "actor": "deepmine/shopify-store-leads",
+  "verifiedOnUtc": "2026-11-30",
+  "source": "public API",
+  "inputFields": [
+    "mode",
+    "storeDomains",
+    "maxStores",
+    "onlyShopify"
+  ],
+  "outputFields": {
+    "domain": {
+      "type": "string"
+    },
+    "name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "url": {
+      "type": "string"
+    },
+    "isShopify": {
+      "type": "boolean"
+    },
+    "currency": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "catalog": {
+      "type": "object"
+    },
+    "technologies": {
+      "type": "array"
+    }
+  },
+  "events": [
+    {
+      "key": "apify-default-dataset-item",
+      "name": "Store result",
+      "description": "One unique store saved to your results. No start fee.",
+      "usdPerEvent": {
+        "FREE": "0.00149",
+        "BRONZE": "0.00129",
+        "SILVER": "0.00109",
+        "GOLD": "0.00089",
+        "PLATINUM": "0.00089",
+        "DIAMOND": "0.00089"
+      },
+      "oneTime": false
+    }
+  ],
+  "defaultBuild": "1.4.5",
+  "pricingEffectiveSince": "2026-11-30T03:49:55.592Z"
+}

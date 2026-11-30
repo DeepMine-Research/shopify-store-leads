@@ -1,0 +1,8 @@
+{
+  "mode": "enrichment",
+  "storeDomains": [
+    "deathwishcoffee.com"
+  ],
+  "maxStores": 1,
+  "onlyShopify": true
+}

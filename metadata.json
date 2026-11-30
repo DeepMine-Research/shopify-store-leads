@@ -1,0 +1,16 @@
+{
+  "repo": "shopify-store-leads",
+  "actor": "deepmine/shopify-store-leads",
+  "homepage": "https://apify.com/deepmine/shopify-store-leads",
+  "description": "Shopify Store Leads via Apify, with Python, Node.js, curl, MCP, and n8n examples.",
+  "topics": [
+    "shopify-store-leads",
+    "shopify",
+    "store-discovery",
+    "ecommerce-data",
+    "apify-actor",
+    "apify-api",
+    "mcp-server",
+    "n8n-workflow"
+  ]
+}
