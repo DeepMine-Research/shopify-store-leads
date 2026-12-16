@@ -2,15 +2,18 @@
   "repo": "shopify-store-leads",
   "actor": "deepmine/shopify-store-leads",
   "homepage": "https://apify.com/deepmine/shopify-store-leads",
-  "description": "Shopify Store Leads via Apify, with Python, Node.js, curl, MCP, and n8n examples.",
+  "description": "Shopify store leads on Apify: find stores by niche or enrich domains with currency, catalog and tech stack. Python, Node.js, cURL, n8n and MCP examples.",
   "topics": [
-    "shopify-store-leads",
-    "shopify",
-    "store-discovery",
-    "ecommerce-data",
+    "apify",
     "apify-actor",
-    "apify-api",
-    "mcp-server",
-    "n8n-workflow"
+    "shopify",
+    "shopify-stores",
+    "shopify-store-leads",
+    "ecommerce-leads",
+    "store-discovery",
+    "lead-generation",
+    "ecommerce-data",
+    "mcp",
+    "n8n"
   ]
 }
