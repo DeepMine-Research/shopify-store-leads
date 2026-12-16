@@ -1,0 +1,7 @@
+{
+  "mode": "enrichment",
+  "storeDomains": [
+    "deathwishcoffee.com"
+  ],
+  "maxStores": 1
+}
