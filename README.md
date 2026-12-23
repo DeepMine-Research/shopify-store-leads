@@ -1,10 +1,31 @@
 # Shopify Store Leads
 
-Discover public Shopify stores by niche or enrich a list of known store domains. The examples call the hosted [Apify Actor](https://apify.com/deepmine/shopify-store-leads) and return its default dataset as JSON.
+## Switch from PNDA in 10 seconds
+
+**From $0.89/1K stores, all-in, $0 start, no login. 3x cheaper than the most used Shopify store leads scraper on Apify.** Change one Actor ID, then fill in the fields below:
+
+```diff
+- run = client.actor("pnda/shopify-woocommerce-stores").call(run_input=run_input)
++ run = client.actor("deepmine/shopify-store-leads").call(run_input=run_input)
+```
 
 <!-- price-sync: actor=deepmine/shopify-store-leads -->
-> **All-in price, checked December 15, 2026:** [Shopify Store Leads](https://apify.com/deepmine/shopify-store-leads) costs $1.49 on Free and $0.89 on Business per 1,000 stores, each unique store charged once, with no start fee.
->
+| Price per 1,000 stores | This Actor | `pnda/shopify-woocommerce-stores` | Cheaper |
+| --- | ---: | ---: | ---: |
+| Free | **$1.49** | $5.00 | 3x |
+| Starter | **$1.29** | $5.00 | 3x |
+| Scale | **$1.09** | $4.75 | 4x |
+| Business | **$0.89** | $4.50 | 5x |
+| Start fee | **$0** | $0.005 per GB of memory | |
+
+USD per 1,000 stores, Apify Store list prices checked December 22, 2026. The headline is the smallest gap of the four plans, rounded down. Add-ons of the other Actor are left out. You need an Apify account and token to run it.
+
+**Input mapping:** `mode` picks discovery or enrichment. Put niches in `keywords`, known stores in `storeDomains`, the merchant country in `country` and the limit in `maxStores`. `hasApps` and `missingApps` filter by technology. Each unique store is charged once.
+
+**Ready to import:** the [n8n workflow](n8n/workflow.json) and [MCP config](mcp/config.json) in this repo. More n8n, Make and MCP files are in [our templates](https://github.com/Preternix/apify-n8n-templates) and on [preternix.com](https://preternix.com/templates/).
+
+Discover public Shopify stores by niche or enrich a list of known store domains. The examples call the hosted [Apify Actor](https://apify.com/deepmine/shopify-store-leads) and return its default dataset as JSON.
+
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
 ## Copy-paste quickstart
@@ -114,9 +135,9 @@ Selected dataset fields. Availability varies by record and input settings.
 
 ## Pricing
 
-Pricing checked on 2026-12-15 UTC. Prices are in USD per 1,000 events. Your Apify plan determines the tier. Check [current pricing](https://apify.com/deepmine/shopify-store-leads/pricing) before running at scale.
+USD per 1,000 events, checked December 22, 2026. Your Apify plan sets the price. Check [current pricing](https://apify.com/deepmine/shopify-store-leads/pricing) before running at scale.
 
-| Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
+| Event | Free | Starter | Scale | Business | Platinum | Diamond | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Store result | $1.49 | $1.29 | $1.09 | $0.89 | $0.89 | $0.89 | One unique store saved to your results. No start fee. |
 
